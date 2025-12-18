@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e0e0e0;
+    flex-direction: column;
+}
+.container {
+    text-align: center;
+    background-color: #f0f0f0;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 20px 0;
+}
+footer {
+    margin-top: 20px;
+    padding: 15px;
+    width: 100%;
+    text-align: center;
+    background-color: #000;
+    color: #fff;
+    position: fixed;
+    bottom: 0;
+}
+@media(max-width:500px){
+    .box{
+        width:90%;
+    }
+    .name{
+        font-size: 20px;
+    }
+}
